@@ -1,15 +1,7 @@
 # Zápisnica stretnutia tímu
 
-**dátum:** 
+**dátum:** 03.12.2018
 
-**čas:** 
-
-**prítomní:**
-
-## Agenda
-
-
-## Výsledky stretnutia
-
+**čas:** 14:30
 
 ## Naplánované úlohy
