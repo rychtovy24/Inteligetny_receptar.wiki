@@ -8,6 +8,7 @@
 * najvýhodnejší formát ukladania údajov
 * BlankNode ako reprezentácia Ingredient, IngredientList
 * či riešiť aj autorov receptov
-* či je dobré získať si zoznam ingrediencií
+* či je dobré získať si stály zoznam ingrediencií
+* keď budem reprezentovať údaje na stránke, či do 3. Prehľad problematiky mám dávať aj HTML 5
 
 ## Naplánované úlohy
