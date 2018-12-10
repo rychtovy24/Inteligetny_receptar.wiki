@@ -8,4 +8,20 @@
 * Ukážka práce s FUSEKI nad vlastnou databázou.
 * 
 
+## Bakalarka
+* obsah
+* 1. osoba PL/trpny rod
+* SK texmaker
+* subject, predicate, object - mozny preklad
+* semanticky web
+* čiarky!!!
+* prvýkrát - spolu
+* slovnik a ontologia - koniec RDF
+* parapragh nie
+
 ## Naplánované úlohy
+* Prepojenie na existujuce
+* naplnit databazu udajmi o jedle a ich lable en, sk
+* napisat k JENA
+* napisat nejaky priklad k Triple
+* pokukat si andriod, skusit sa zamysliet na d tym hned v nadroide a nie ako desktop
