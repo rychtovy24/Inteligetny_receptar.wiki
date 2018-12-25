@@ -1,7 +1,7 @@
 # Požiadavky na web-stránku
 ## Dostupné aktivity na web-stránke
 1. Prihlásenie a registrácia užívateľa
-2. rozdiel medzi prihláseným a neprihláseným používateľom bude, že prihlásený používateľ bude môcť pridávať recepty a editovať svoje vlastné recepty. Neprihlásený používateľ bude môcť len prezerať stránku s obmedzenou funkcionalitou na nej.
++. rozdiel medzi prihláseným a neprihláseným používateľom bude, že prihlásený používateľ bude môcť pridávať recepty a editovať svoje vlastné recepty. Neprihlásený používateľ bude môcť len prezerať stránku s obmedzenou funkcionalitou na nej.
 3. Prihlásený používateľ má možnosť uchovávať si vlastnú chladničku(súbor ingrediencií) a zisťovať aké recepty môže navariť z daných ingrediencií. K ingredienciám musí zadávať aj množstvá aby sa dalo zistiť aké jedlá môže navariť. 
 4. Recepty sa pre prihláseného používateľa dajú zisťovať nasledovnými spôsobmi:
   4.1. Recept sa vyhľadáva podľa názvu.
