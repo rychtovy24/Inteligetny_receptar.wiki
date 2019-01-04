@@ -17,3 +17,9 @@
 * 
 
 ## Naplánované úlohy
+* vyhladavanie podla nazvu
+* vyhladavanie podla ingrediencii
+* zobrazit tie co mam
+* EASYRDF
+* LARAVEL
+* FUSEKI, TDB
